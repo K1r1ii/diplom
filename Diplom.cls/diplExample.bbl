@@ -1,0 +1,100 @@
+\begin{thebibliography}{1}
+\def\selectlanguageifdefined#1{
+\expandafter\ifx\csname date#1\endcsname\relax
+\else\selectlanguage{#1}\fi}
+\providecommand*{\href}[2]{{\small #2}}
+\providecommand*{\url}[1]{{\small #1}}
+\providecommand*{\BibUrl}[1]{\url{#1}}
+\providecommand{\BibAnnote}[1]{}
+\providecommand*{\BibEmph}[1]{#1}
+\ProvideTextCommandDefault{\cyrdash}{\iflanguage{russian}{\hbox
+  to.8em{--\hss--}}{\textemdash}}
+\providecommand*{\BibDash}{\ifdim\lastskip>0pt\unskip\nobreak\hskip.2em plus
+  0.1em\fi
+\cyrdash\hskip.2em plus 0.1em\ignorespaces}
+\renewcommand{\newblock}{\ignorespaces}
+
+\bibitem{Cook:1971}
+\selectlanguageifdefined{russian}
+Cook~S.~A. The complexity of theorem-proving procedures~// \BibEmph{Proceedings
+  of the third annual ACM symposium on Theory of computing}. \BibDash
+\newblock 1971. \BibDash
+\newblock {^^d0^^a1.}~151--158.
+
+\bibitem{Pupyrev:2010}
+\selectlanguageifdefined{russian}
+Пупырев~С.~Н., Тихонов~А.~В. Визуализация
+  динамических графов для анализа сложных
+  сетей~// \BibEmph{Модел. и анализ информ.
+  систем}. \BibDash
+\newblock 2010. \BibDash
+\newblock ^^d0^^a2.~17, {^^e2^^84^^96}~1. \BibDash
+\newblock {^^d0^^a1.}~117--135.
+
+\bibitem{Kuzmin:2000}
+\selectlanguageifdefined{russian}
+Кузьмин~И.~Г. Некоторые проблемы
+  государственных финансов в современной
+  России~// \BibEmph{Российские предприятия в
+  системе рыночных отношений, материалы
+  научно-практич. конф. Ярославль, 17--18~окт.
+  2000~г. /~отв.~ред. Л.Б.~Парфенова}. \BibDash
+\newblock 2000. \BibDash
+\newblock {^^d0^^a1.}~86--90.
+
+\bibitem{GOST-2001}
+\selectlanguageifdefined{russian}
+Аппаратура радиоэлектронная бытовая.
+  Входные и выходные параметры и типы
+  соединений. Технические требования. Введ.
+  2002-01-01. М~// \BibEmph{ГОСТ Р~517721-2001}. \BibDash
+\newblock 2001. \BibDash
+\newblock {^^d0^^a1.}~27.
+
+\bibitem{TeX:YarSU}
+\selectlanguageifdefined{russian}
+TeX в ЯрГУ. \BibDash
+\newblock {^^d0^^a0^^d0^^b5^^d0^^b6^^d0^^b8^^d0^^bc
+  ^^d0^^b4^^d0^^be^^d1^^81^^d1^^82^^d1^^83^^d0^^bf^^d0^^b0}:
+  \BibUrl{http://www.tex.uniyar.ac.ru} ({^^d0^^b4^^d0^^b0^^d1^^82^^d0^^b0
+  ^^d0^^be^^d0^^b1^^d1^^80^^d0^^b0^^d1^^89^^d0^^b5^^d0^^bd^^d0^^b8^^d1^^8f}:
+  20.05.2017).
+
+\bibitem{Oetiker:2016}
+\selectlanguageifdefined{russian}
+The Not So Short Introduction to \LaTeXe. \BibDash
+\newblock {^^d0^^a0^^d0^^b5^^d0^^b6^^d0^^b8^^d0^^bc
+  ^^d0^^b4^^d0^^be^^d1^^81^^d1^^82^^d1^^83^^d0^^bf^^d0^^b0}:
+  \BibUrl{https://tobi.oetiker.ch/lshort/lshort.pdf}
+  ({^^d0^^b4^^d0^^b0^^d1^^82^^d0^^b0
+  ^^d0^^be^^d0^^b1^^d1^^80^^d0^^b0^^d1^^89^^d0^^b5^^d0^^bd^^d0^^b8^^d1^^8f}:
+  01.06.2017).
+
+\bibitem{Kotelnikov:2004}
+\selectlanguageifdefined{russian}
+Котельников~И.~А., Чеботарёв~П.~З. \LaTeXe{}
+  по-русски. \BibDash
+\newblock Новосибирск~: Сибирский хронограф, 2004.
+  \BibDash
+\newblock 496~{^^d1^^81.}
+
+\bibitem{tikz}
+\selectlanguageifdefined{russian}
+Tantau~T. PGF--- Create PostScript and PDF graphics in \TeX. \BibDash
+\newblock {^^d0^^a0^^d0^^b5^^d0^^b6^^d0^^b8^^d0^^bc
+  ^^d0^^b4^^d0^^be^^d1^^81^^d1^^82^^d1^^83^^d0^^bf^^d0^^b0}:
+  \BibUrl{https://www.ctan.org/pkg/pgf} ({^^d0^^b4^^d0^^b0^^d1^^82^^d0^^b0
+  ^^d0^^be^^d0^^b1^^d1^^80^^d0^^b0^^d1^^89^^d0^^b5^^d0^^bd^^d0^^b8^^d1^^8f}:
+  17.05.2017).
+
+\bibitem{Kirutenko:2014}
+\selectlanguageifdefined{russian}
+Кирютенко~Ю.~А. TikZ \& PGF. Создание графики в
+  \LaTeXe-документах. \BibDash
+\newblock Ростов-на-Дону, 2014. \BibDash
+\newblock 277~{^^d1^^81.} \BibDash
+\newblock {^^d0^^a0^^d0^^b5^^d0^^b6^^d0^^b8^^d0^^bc
+  ^^d0^^b4^^d0^^be^^d1^^81^^d1^^82^^d1^^83^^d0^^bf^^d0^^b0}:
+  \BibUrl{https://open-edu.sfedu.ru/files/pgf-ru-all-method.pdf}.
+
+\end{thebibliography}
