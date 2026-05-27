@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.6.2)  26 MAY 2026 00:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.6.2)  28 MAY 2026 01:22
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1770,11 +1770,7 @@ File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count350
 \l__pdf_internal_box=\box80
 )
-(./diplExample.aux
-
-LaTeX Warning: Label `tab:1' multiply defined.
-
-)
+(./diplExample.aux)
 \openout1 = `diplExample.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 57.
@@ -1958,18 +1954,18 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `PTSerif-TLF' (encoding: OT1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-)
+ [3
+
+])
 \tf@toc=\write5
 \openout5 = `diplExample.toc'.
 
- [3
 
-]
-[4
+[4] [5
 
 ]
 {\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 1.
-[5
+[6
 
 ]
 Underfull \hbox (badness 10000) in paragraph at lines 179--180
@@ -2016,33 +2012,94 @@ Underfull \hbox (badness 1033) in paragraph at lines 184--185
 \T2A/PTSerif-TLF/m/n/12 (+20) дан-ные ни-как не за-щи-
  []
 
-[6] [7] [8] [9]
+[7] [8] [9] [10]
 {\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 2.
-<apple.jpg, id=164, 210.7875pt x 240.9pt>
+[11
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 308--309
+[]|\T2A/PTSerif-TLF/b/n/12 (+20) Работа с
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 318--319
+[]|\T2A/PTSerif-TLF/m/n/12 (+20) Через сто-рон-ние
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 319--319
+[]|\T2A/PTSerif-TLF/m/n/12 (+20) Вручную
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 319--319
+\T2A/PTSerif-TLF/m/n/12 (+20) или сто-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 319--319
+\T2A/PTSerif-TLF/m/n/12 (+20) рон-ние
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 323--324
+[]|\T2A/PTSerif-TLF/m/n/12 (+20) Частично встро-ен-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 324--325
+[]|\T2A/PTSerif-TLF/m/n/12 (+20) Встроенная
+ []
+
+[12] [13]
+Overfull \hbox (2.46825pt too wide) in paragraph at lines 371--372
+[]\T2A/PTSerif-TLF/m/n/12 (-20) Для кон-тей-не-ри-за-ции при-ло-же-ния ис-поль-
+зу-ют-ся тех-но-ло-гии Docker и Docker
+ []
+
+
+LaTeX Warning: Reference `app:structure' on page 14 undefined on input line 382
+.
+
+[14]
+<general_scheme.png, id=262, 1091.07625pt x 618.31pt>
+File: general_scheme.png Graphic file (type png)
+<use general_scheme.png>
+Package pdftex.def Info: general_scheme.png  used on input line 401.
+(pdftex.def)             Requested size: 455.24411pt x 257.98076pt.
+ [15 <./general_scheme.png>] [16]
+<er_diagram.png, id=285, 598.235pt x 740.7675pt>
+File: er_diagram.png Graphic file (type png)
+<use er_diagram.png>
+Package pdftex.def Info: er_diagram.png  used on input line 445.
+(pdftex.def)             Requested size: 318.66948pt x 394.59427pt.
+ [17 <./er_diagram.png>] [18]
+{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 3.
+<apple.jpg, id=297, 210.7875pt x 240.9pt>
 File: apple.jpg Graphic file (type jpg)
 <use apple.jpg>
-Package pdftex.def Info: apple.jpg  used on input line 282.
+Package pdftex.def Info: apple.jpg  used on input line 462.
 (pdftex.def)             Requested size: 136.57462pt x 156.0869pt.
-[10
+[19
 
  <./apple.jpg>]
 
-LaTeX Warning: Reference `app:source' on page 11 undefined on input line 329.
+LaTeX Warning: Reference `app:source' on page 20 undefined on input line 509.
 
-[11]
-{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 3.
+[20]
+{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 4.
 
 LaTeX Font Warning: Font shape `OT1/cmss/m/n' in size <13.3> not available
-(Font)              size <14.4> substituted on input line 362.
+(Font)              size <14.4> substituted on input line 542.
 
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmss' (encoding: OT1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-[12
+[21
 
 ]
-{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 4.
+{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 5.
 
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
 zlibrarypositioning.code.tex
@@ -2069,16 +2126,16 @@ File: tikzlibraryshapes.geometric.code.tex 2023-01-15 v3.1.10 (3.1.10)
 s.geometric.code.tex
 File: pgflibraryshapes.geometric.code.tex 2023-01-15 v3.1.10 (3.1.10)
 ))
-Overfull \hbox (37.85542pt too wide) in paragraph at lines 403--404
+Overfull \hbox (37.85542pt too wide) in paragraph at lines 583--584
  [][] 
  []
 
-[13
+[22
 
 ]
-{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 5.
+{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 6.
 LaTeX Font Info:    Trying to load font information for T2A+PTMono-TLF on input
- line 431.
+ line 611.
 (/usr/share/texlive/texmf-dist/tex/latex/paratype/T2APTMono-TLF.fd
 File: T2APTMono-TLF.fd 2014/02/02 Font definitions for T2A/PTMono-TLF.
 )
@@ -2087,7 +2144,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Trying to load font information for T2A+PTSans-TLF on input
- line 455.
+ line 635.
 
 (/usr/share/texlive/texmf-dist/tex/latex/paratype/T2APTSans-TLF.fd
 File: T2APTSans-TLF.fd 2011/05/04 (autoinst with patch) Font definitions for T2
@@ -2097,14 +2154,14 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `PTSans-TLF' (encoding: T2A).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [14
+ [23
 
 {/usr/share/texlive/texmf-dist/fonts/enc/dvips/paratype/ptmono_t2a.enc}{/usr/sh
 are/texlive/texmf-dist/fonts/enc/dvips/paratype/ptsans_t2a.enc}] (./diplExample
 .bbl
-[15
+[24
 
-]) [16
+]) [25
 
 ] (./diplExample.aux)
  ***********
@@ -2119,18 +2176,15 @@ LaTeX Font Warning: Size substitutions with differences
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: There were multiply-defined labels.
-
 Package rerunfilecheck Info: File `diplExample.out' has not changed.
-(rerunfilecheck)             Checksum: 08B8D8C327D6130BA170D7D0055FEF41;3585.
+(rerunfilecheck)             Checksum: 429C7E825C356E9C3362300467724A84;6775.
  ) 
 Here is how much of TeX's memory you used:
- 32892 strings out of 474222
- 609293 string characters out of 5748734
- 1935975 words of memory out of 5000000
- 54284 multiletter control sequences out of 15000+600000
- 669368 words of font info for 223 fonts, out of 8000000 for 9000
+ 32981 strings out of 474222
+ 610771 string characters out of 5748734
+ 1936975 words of memory out of 5000000
+ 54323 multiletter control sequences out of 15000+600000
+ 671230 words of font info for 232 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,19n,93p,1177b,866s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/paratype/ptserif/PTF55F.pfb></usr/
@@ -2146,10 +2200,10 @@ sfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts
 ></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr
 /share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/
 share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on diplExample.pdf (16 pages, 203146 bytes).
+Output written on diplExample.pdf (25 pages, 290964 bytes).
 PDF statistics:
- 345 PDF objects out of 1000 (max. 8388607)
- 295 compressed objects within 3 object streams
- 95 named destinations out of 1000 (max. 500000)
- 58018 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 488 PDF objects out of 1000 (max. 8388607)
+ 423 compressed objects within 5 object streams
+ 132 named destinations out of 1000 (max. 500000)
+ 58148 words of extra memory for PDF output out of 61914 (max. 10000000)
 

@@ -461,4 +461,4 @@ CI pipeline (GitHub Actions).
 diagram sequence;
 Docker compose;
 Swagger/OpenAPI;
-role model (RBAC).
+role model (RBAC).дддд
