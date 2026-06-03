@@ -1,2 +1,20 @@
-1. Архитектура приложения -> структура проекта (app:structure)
+Настройка приложения -> main.py
+Конфигурация проекта -> config.py
+Авторизация с помощью JWT -> файл dependensies.py (app.dependensies)
+Работа с паролями -> класс Password
+Конец системы авторизации -> диаграмма uml (лежит в каталоге диплома)
+Пагинация -> пример json с пагинацией
+мероприятия -> event_endpoints.png
+Docker -> docker_compose (файл docker-compose.yml)
+Тестирование -> coverage (фотка покрытия)
 
+Источники:
+	\bibitem{auth}
+	Создание собственного API на Python (FastAPI): Авторизация, Аутентификация и роли пользователей: \url{https://habr.com/ru/articles/829742/}
+	(дата обращения: 20.02.2025)
+	
+	\bibitem{FastAPI}
+	FastAPI Documentation: \url{https://fastapi.tiangolo.com/}
+	(дата обращения: 02.02.2025)
+	
+	

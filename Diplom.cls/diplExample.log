@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.6.2)  28 MAY 2026 01:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.6.2)  4 JUN 2026 00:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1956,12 +1956,17 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
  [3
 
-])
+]
+Overfull \hbox (0.72247pt too wide) in paragraph at lines 46--46
+ [][] [][]\T2A/PTSerif-TLF/m/n/12 (-20) –азвертывание при-ло-же-ни€ с ис-поль-з
+о-ва-ни-ем Docker и Docker Compose[] [][]  
+ []
+
+)
 \tf@toc=\write5
 \openout5 = `diplExample.toc'.
 
-
-[4] [5
+ [4] [5
 
 ]
 {\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 1.
@@ -2057,85 +2062,91 @@ Overfull \hbox (2.46825pt too wide) in paragraph at lines 371--372
 зу-ют-с€ тех-но-ло-гии Docker и Docker
  []
 
-
-LaTeX Warning: Reference `app:structure' on page 14 undefined on input line 382
-.
-
 [14]
-<general_scheme.png, id=262, 1091.07625pt x 618.31pt>
+<general_scheme.png, id=399, 1091.07625pt x 618.31pt>
 File: general_scheme.png Graphic file (type png)
 <use general_scheme.png>
 Package pdftex.def Info: general_scheme.png  used on input line 401.
 (pdftex.def)             Requested size: 455.24411pt x 257.98076pt.
  [15 <./general_scheme.png>] [16]
-<er_diagram.png, id=285, 598.235pt x 740.7675pt>
+<er_diagram.png, id=420, 598.235pt x 740.7675pt>
 File: er_diagram.png Graphic file (type png)
 <use er_diagram.png>
 Package pdftex.def Info: er_diagram.png  used on input line 445.
 (pdftex.def)             Requested size: 318.66948pt x 394.59427pt.
  [17 <./er_diagram.png>] [18]
 {\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 3.
-<apple.jpg, id=297, 210.7875pt x 240.9pt>
-File: apple.jpg Graphic file (type jpg)
-<use apple.jpg>
-Package pdftex.def Info: apple.jpg  used on input line 462.
-(pdftex.def)             Requested size: 136.57462pt x 156.0869pt.
 [19
 
- <./apple.jpg>]
-
-LaTeX Warning: Reference `app:source' on page 20 undefined on input line 509.
-
-[20]
-{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 4.
-
-LaTeX Font Warning: Font shape `OT1/cmss/m/n' in size <13.3> not available
-(Font)              size <14.4> substituted on input line 542.
-
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `cmss' (encoding: OT1).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
-[21
-
 ]
-{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 5.
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
-zlibrarypositioning.code.tex
-File: tikzlibrarypositioning.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.space
-d.code.tex
-File: pgflibraryarrows.spaced.code.tex 2023-01-15 v3.1.10 (3.1.10)
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.code.
-tex
-File: pgflibraryarrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\arrowsize=\dimen324
-))
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
-zlibrarycalc.code.tex
-File: tikzlibrarycalc.code.tex 2023-01-15 v3.1.10 (3.1.10)
-)
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
-zlibraryshapes.geometric.code.tex
-File: tikzlibraryshapes.geometric.code.tex 2023-01-15 v3.1.10 (3.1.10)
-
-(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshape
-s.geometric.code.tex
-File: pgflibraryshapes.geometric.code.tex 2023-01-15 v3.1.10 (3.1.10)
-))
-Overfull \hbox (37.85542pt too wide) in paragraph at lines 583--584
- [][] 
+<auth_endpoints.png, id=440, 1446.40375pt x 360.34625pt>
+File: auth_endpoints.png Graphic file (type png)
+<use auth_endpoints.png>
+Package pdftex.def Info: auth_endpoints.png  used on input line 485.
+(pdftex.def)             Requested size: 455.24411pt x 113.41618pt.
+ [20 <./auth_endpoints.png>]
+Overfull \hbox (45.52362pt too wide) in paragraph at lines 506--507
+\T2A/PTSerif-TLF/m/n/12 (-20) ар-гу-мент user и уста-нав-ли-ва-ет-с€ за-ви-си-м
+ость от функ-ции get_currennt_user_by_access_token.
  []
 
-[22
+[21]
+<profile_endpoints.png, id=455, 1449.415pt x 357.335pt>
+File: profile_endpoints.png Graphic file (type png)
+<use profile_endpoints.png>
+Package pdftex.def Info: profile_endpoints.png  used on input line 535.
+(pdftex.def)             Requested size: 455.24411pt x 112.23396pt.
+ [22] [23 <./profile_endpoints.png>] [24]
+<redis_example.png, id=475, 900.36375pt x 591.20876pt>
+File: redis_example.png Graphic file (type png)
+<use redis_example.png>
+Package pdftex.def Info: redis_example.png  used on input line 584.
+(pdftex.def)             Requested size: 455.24411pt x 298.93243pt.
+<inventory_endpoints.png, id=477, 1447.4075pt x 466.74374pt>
+File: inventory_endpoints.png Graphic file (type png)
+<use inventory_endpoints.png>
+Package pdftex.def Info: inventory_endpoints.png  used on input line 602.
+(pdftex.def)             Requested size: 455.24411pt x 146.80428pt.
+ [25 <./redis_example.png>]
+
+LaTeX Warning: Reference `app:pagination_json' on page 26 undefined on input li
+ne 613.
+
+[26 <./inventory_endpoints.png>] [27]
+<sql.png, id=500, 621.32124pt x 214.8025pt>
+File: sql.png Graphic file (type png)
+<use sql.png>
+Package pdftex.def Info: sql.png  used on input line 686.
+(pdftex.def)             Requested size: 455.24411pt x 157.38792pt.
+ [28]
+<dev_logs.png, id=507, 1422.31375pt x 306.14375pt>
+File: dev_logs.png Graphic file (type png)
+<use dev_logs.png>
+Package pdftex.def Info: dev_logs.png  used on input line 702.
+(pdftex.def)             Requested size: 455.24411pt x 97.98668pt.
+ [29 <./sql.png> <./dev_logs.png>]
+[30]
+Overfull \hbox (0.78542pt too wide) in paragraph at lines 731--733
+[]\T2A/PTSerif-TLF/m/n/12 (-20) ƒл€ управ-ле-ни€ все-ми ком-по-нен-та-ми си-сте
+-мы ис-поль-зу-ет-с€ Docker Compose
+ []
+
+[31]
+{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 4.
+[32
 
 ]
-{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 6.
+<db_fixture.png, id=530, 563.10374pt x 162.6075pt>
+File: db_fixture.png Graphic file (type png)
+<use db_fixture.png>
+Package pdftex.def Info: db_fixture.png  used on input line 766.
+(pdftex.def)             Requested size: 455.24411pt x 131.46075pt.
+ [33 <./db_fixture.png>] [34] [35
+
+] (./diplExample.bbl [36]
 LaTeX Font Info:    Trying to load font information for T2A+PTMono-TLF on input
- line 611.
+ line 24.
+
 (/usr/share/texlive/texmf-dist/tex/latex/paratype/T2APTMono-TLF.fd
 File: T2APTMono-TLF.fd 2014/02/02 Font definitions for T2A/PTMono-TLF.
 )
@@ -2143,27 +2154,197 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `PTMono-TLF' (encoding: T2A).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Trying to load font information for T2A+PTSans-TLF on input
- line 635.
 
-(/usr/share/texlive/texmf-dist/tex/latex/paratype/T2APTSans-TLF.fd
-File: T2APTSans-TLF.fd 2011/05/04 (autoinst with patch) Font definitions for T2
-A/PTSans-TLF.
+Underfull \hbox (badness 1762) in paragraph at lines 41--47
+[]\T2A/PTSerif-TLF/m/n/12 (+20) FastAPI Documentation. ^^V –е-жим до-сту-па: []
+$\T2A/PTMono-TLF/m/n/12 https : / / fastapi . tiangolo .
+ []
+
+) [37
+
+{/usr/share/texlive/texmf-dist/fonts/enc/dvips/paratype/ptmono_t2a.enc}]
+{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre } \
+CYRA .
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 846.
+(./code/main.py
+Overfull \hbox (34.36087pt too wide) in paragraph at lines 9--10
+[][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (106.3616pt too wide) in paragraph at lines 10--11
+[][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (34.36087pt too wide) in paragraph at lines 11--12
+[][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (192.76248pt too wide) in paragraph at lines 19--20
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (127.96182pt too wide) in paragraph at lines 33--34
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+[38
+
+]
+Overfull \hbox (77.56131pt too wide) in paragraph at lines 42--43
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
 )
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `PTSans-TLF' (encoding: T2A).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
- [23
+Overfull \hbox (27.1608pt too wide) in paragraph at lines 57--846
+[][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
 
-{/usr/share/texlive/texmf-dist/fonts/enc/dvips/paratype/ptmono_t2a.enc}{/usr/sh
-are/texlive/texmf-dist/fonts/enc/dvips/paratype/ptsans_t2a.enc}] (./diplExample
-.bbl
-[24
+[39]
+{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre } \
+CYRB .
+(./code/config.py [40
 
-]) [25
+]
+Overfull \hbox (171.16226pt too wide) in paragraph at lines 41--42
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
 
-] (./diplExample.aux)
+
+Overfull \hbox (531.16592pt too wide) in paragraph at lines 47--49
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (502.36563pt too wide) in paragraph at lines 52--54
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (84.76138pt too wide) in paragraph at lines 56--58
+[][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+) [41]
+{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre } \
+CYRV .
+(./code/dependensies.py
+Overfull \hbox (41.56094pt too wide) in paragraph at lines 5--7
+[][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (163.96219pt too wide) in paragraph at lines 8--9
+[][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (5.56058pt too wide) in paragraph at lines 22--23
+[][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (221.56277pt too wide) in paragraph at lines 23--24
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+[42
+
+]
+Overfull \hbox (27.1608pt too wide) in paragraph at lines 42--43
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (34.36087pt too wide) in paragraph at lines 48--49
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (70.36124pt too wide) in paragraph at lines 54--55
+[][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (27.1608pt too wide) in paragraph at lines 62--63
+[][][][][][][][][][][][][] 
+ []
+
+)
+Overfull \hbox (41.56094pt too wide) in paragraph at lines 63--868
+[][][][][][][][][][][][][] 
+ []
+
+[43]
+{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre } \
+CYRG .
+(./code/password.py
+Overfull \hbox (12.76065pt too wide) in paragraph at lines 4--6
+[][][][][][][][][][][][][][][][][][][][] 
+ []
+
+
+Overfull \hbox (120.76175pt too wide) in paragraph at lines 13--14
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+)
+Overfull \hbox (19.96072pt too wide) in paragraph at lines 14--879
+[][][][][][][][][][][][][][][][][] 
+ []
+
+[44
+
+]
+{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre } \
+CYRD .
+<uml-sequence-auth.png, id=811, 800.9925pt x 1298.8525pt>
+File: uml-sequence-auth.png Graphic file (type png)
+<use uml-sequence-auth.png>
+Package pdftex.def Info: uml-sequence-auth.png  used on input line 885.
+(pdftex.def)             Requested size: 318.66948pt x 516.73734pt.
+[45
+
+ <./uml-sequence-auth.png>]
+{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre } \
+CYRE .
+(./code/pagination.json) [46
+
+]
+{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre } \
+CYRZH .
+<event-endpoints.png, id=839, 1310.8975pt x 912.40875pt>
+File: event-endpoints.png Graphic file (type png)
+<use event-endpoints.png>
+Package pdftex.def Info: event-endpoints.png  used on input line 903.
+(pdftex.def)             Requested size: 455.24411pt x 316.85577pt.
+[47
+
+ <./event-endpoints.png>]
+{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre } \
+CYRZ .
+(./code/docker-compose.yml
+Overfull \hbox (99.16153pt too wide) in paragraph at lines 26--27
+[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][] 
+ []
+
+[48
+
+]) [49]
+{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre } \
+CYRI .
+<coverage.png, id=899, 787.94376pt x 794.97pt>
+File: coverage.png Graphic file (type png)
+<use coverage.png>
+Package pdftex.def Info: coverage.png  used on input line 921.
+(pdftex.def)             Requested size: 455.24411pt x 459.29977pt.
+[50
+
+ <./coverage.png>] (./diplExample.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -2177,33 +2358,24 @@ LaTeX Font Warning: Size substitutions with differences
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `diplExample.out' has not changed.
-(rerunfilecheck)             Checksum: 429C7E825C356E9C3362300467724A84;6775.
+(rerunfilecheck)             Checksum: EEC297A3C4F3614823570DB9B7838219;14933.
  ) 
 Here is how much of TeX's memory you used:
- 32981 strings out of 474222
- 610771 string characters out of 5748734
- 1936975 words of memory out of 5000000
- 54323 multiletter control sequences out of 15000+600000
- 671230 words of font info for 232 fonts, out of 8000000 for 9000
+ 31738 strings out of 474222
+ 567398 string characters out of 5748734
+ 1970975 words of memory out of 5000000
+ 52822 multiletter control sequences out of 15000+600000
+ 629139 words of font info for 188 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,19n,93p,1177b,866s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,10n,93p,1428b,1929s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/paratype/ptserif/PTF55F.pfb></usr/
-share/texlive/texmf-dist/fonts/type1/paratype/ptserif/PTF56F.pfb></usr/share/te
-xlive/texmf-dist/fonts/type1/paratype/ptserif/PTF75F.pfb></usr/share/texlive/te
-xmf-dist/fonts/type1/paratype/ptmono/PTM55F.pfb></usr/share/texlive/texmf-dist/
-fonts/type1/paratype/ptsans/PTS55F.pfb></usr/share/texlive/texmf-dist/fonts/typ
-e1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
-lic/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
-sfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts
-/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr
-12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss12.pfb
-></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr
-/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/
-share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on diplExample.pdf (25 pages, 290964 bytes).
+share/texlive/texmf-dist/fonts/type1/paratype/ptserif/PTF75F.pfb></usr/share/te
+xlive/texmf-dist/fonts/type1/paratype/ptmono/PTM55F.pfb></usr/share/texlive/tex
+mf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb>
+Output written on diplExample.pdf (50 pages, 846480 bytes).
 PDF statistics:
- 488 PDF objects out of 1000 (max. 8388607)
- 423 compressed objects within 5 object streams
- 132 named destinations out of 1000 (max. 500000)
- 58148 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 1023 PDF objects out of 1200 (max. 8388607)
+ 929 compressed objects within 10 object streams
+ 437 named destinations out of 1000 (max. 500000)
+ 37417 words of extra memory for PDF output out of 42996 (max. 10000000)
 

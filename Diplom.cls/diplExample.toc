@@ -21,17 +21,35 @@
 \contentsline {section}{\numberline {2.3}Проектирование базы данных}{16}{section.2.3}%
 \contentsline {subsection}{\numberline {2.3.1}Основные сущности}{16}{subsection.2.3.1}%
 \contentsline {subsection}{\numberline {2.3.2}Связи между сущностями}{17}{subsection.2.3.2}%
-\contentsline {chapter}{\numberline {3}Оформление элементов текста}{19}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Рисунки и таблицы}{19}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Заголовки и приложения}{20}{section.3.2}%
-\contentsline {subsection}{\numberline {3.2.1}Заголовки}{20}{subsection.3.2.1}%
-\contentsline {subsection}{\numberline {3.2.2}Приложения}{20}{subsection.3.2.2}%
-\contentsline {section}{\numberline {3.3}Нумерация страниц}{20}{section.3.3}%
-\contentsline {chapter}{\numberline {4}Формулы}{21}{chapter.4}%
-\contentsline {chapter}{\numberline {5}Рисуем с помощью TikZ}{22}{chapter.5}%
-\contentsline {chapter}{\numberline {6}Псевдокод}{23}{chapter.6}%
-\contentsline {chapter}{Заключение}{24}{chapter*.12}%
-\contentsline {chapter}{Список литературы}{25}{chapter*.13}%
+\contentsline {chapter}{\numberline {3}Реализация системы}{19}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Общая настройка приложения}{19}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Настройка приложения}{19}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Конфигурация проекта}{19}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Сервис аутентификации и авторизации}{20}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Описание запросов}{20}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Авторизация с помощью JWT}{21}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Работа с паролями}{21}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Система отправки приглашения}{22}{subsection.3.2.4}%
+\contentsline {section}{\numberline {3.3}Профиль пользователя}{22}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Описание запросов}{22}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Получение данных пользователя}{23}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Частичное обновление полей}{24}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}Redis}{24}{subsection.3.3.4}%
+\contentsline {section}{\numberline {3.4}Сервис инвентаря}{25}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Описание запросов}{25}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Пагинация}{26}{subsection.3.4.2}%
+\contentsline {section}{\numberline {3.5}Мероприятия}{26}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Основные операции с мероприятиями}{27}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Управление командой}{27}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}Управление списком оборудования}{28}{subsection.3.5.3}%
+\contentsline {section}{\numberline {3.6}Логирование}{29}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Развертывание приложения с использованием Docker и Docker Compose}{30}{section.3.7}%
+\contentsline {chapter}{\numberline {4}Тестирование системы}{32}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Подход к тестированию}{32}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Организация тестового окружения}{32}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Анализ покрытия кода тестами}{33}{section.4.3}%
+\contentsline {chapter}{Заключение}{35}{chapter*.15}%
+\contentsline {chapter}{Список литературы}{37}{chapter*.16}%
 \babel@toc {russian}{}\relax 
 \babel@toc {russian}{}\relax 
 \babel@toc {russian}{}\relax 
@@ -44,10 +62,13 @@
 \babel@toc {russian}{}\relax 
 \babel@toc {russian}{}\relax 
 \babel@toc {russian}{}\relax 
-\babel@toc {russian}{}\relax 
-\babel@toc {russian}{}\relax 
-\babel@toc {russian}{}\relax 
-\babel@toc {russian}{}\relax 
-\babel@toc {russian}{}\relax 
-\babel@toc {russian}{}\relax 
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }~\numberline {\CYRA }Содержание файла main.py}{38}{appendix.A}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }~\numberline {\CYRB }Содержание файла config.py}{40}{appendix.B}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }~\numberline {\CYRV }Реализация работы с JWT токенами}{42}{appendix.C}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }~\numberline {\CYRG }Реализация работы с паролями}{44}{appendix.D}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }~\numberline {\CYRD }Диаграмма последовательностей сервиса Auth}{45}{appendix.E}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }~\numberline {\CYRE }Пример json записи с пагинацией}{46}{appendix.F}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }~\numberline {\CYRZH }Полный список эндпоинтов сервиса Events}{47}{appendix.G}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }~\numberline {\CYRZ }Содержание файла docker-compose.yml}{48}{appendix.H}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyri \cyrl \cyro \cyrzh \cyre \cyrn \cyri \cyre }~\numberline {\CYRI }Отчет покрытия кода тестами}{50}{appendix.I}%
 \contentsfinish 
